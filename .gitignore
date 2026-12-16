@@ -1,0 +1,20 @@
+# Claves y configuración local
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+config.yml
+cloudflared.exe
+
+# Entornos y cachés de Python
+.venv*/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Índice local de Chroma
+chroma_db*/
+
+# Los resultados de experiments/results se incluyen en el repositorio

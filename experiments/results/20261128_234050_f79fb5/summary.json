@@ -1,0 +1,56 @@
+{
+  "run_id": "20261128_234050_f79fb5",
+  "llm": "llama3.1",
+  "embeddings": "nomic-embed-text",
+  "corpus_manifest_sha256": "b4c630dd729e4ce6f072de2c9ae2e717ccd7153e1f58a7bac778e902b87cfd96",
+  "corpus_files": [
+    {
+      "name": "avion_helado_klarens.txt",
+      "sha256": "48c184b6370b28d73a4d15217eeeae5c0a2a4168c9464028eba37b56c2373792"
+    },
+    {
+      "name": "cultura_vallenato.txt",
+      "sha256": "51e434fcaa96ea673e7760c51a9fc51ae743184a015a539f3f923c788c76ecdb"
+    },
+    {
+      "name": "eventos_y_festivales.txt",
+      "sha256": "bfb9fbbb1e0de57ac93f0ab31cb3657963431100fc0883f6240dafb10ca5898f"
+    },
+    {
+      "name": "geografia_y_clima.txt",
+      "sha256": "8746ec4b866092fcd665396852cf59aa8434aadbbab2d1e7e777321c76a22b9a"
+    },
+    {
+      "name": "klarens_productos_puntosventa.txt",
+      "sha256": "f7b64649f4696d51d210f3f740a5be281a987486993ba7e3fabb66ad60ff3ef0"
+    },
+    {
+      "name": "personajes_ilustres.txt",
+      "sha256": "4ce363ff2a0ec7720fe832830f78669a3c0002d47c5c3bd7321fd1e4d210bf90"
+    },
+    {
+      "name": "turismo_gastronomia.txt",
+      "sha256": "067aad864f34ee796829dbf0f2ab052cedf2bfac1e7b34ae869773f8902e0a0a"
+    },
+    {
+      "name": "valledupar_historia.txt",
+      "sha256": "0b0eb197a5f9483c209f6b9e3c75ce388463b0ebe0df01f6c6f971f18bc9e696"
+    }
+  ],
+  "cases": 1,
+  "variants": [
+    "remindrag"
+  ],
+  "results": {
+    "remindrag/initial": {
+      "n": 1,
+      "mean_latency_seconds": 45.202,
+      "median_latency_seconds": 45.202,
+      "mean_source_recall_at_4": 1.0,
+      "mean_evidence_coverage_at_4": 1.0,
+      "mean_llm_calls": 3,
+      "mean_tokens_estimated": 1199
+    }
+  },
+  "note": "La calidad requiere completar manual_review.csv; los tokens pueden ser estimados."
+}

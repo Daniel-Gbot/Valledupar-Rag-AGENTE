@@ -1,0 +1,130 @@
+{
+  "run_id": "20261129_235404_cc1a51",
+  "llm": "llama3.1",
+  "embeddings": "nomic-embed-text",
+  "corpus_manifest_sha256": "d20158896b0421d1546009d0e6be3924eb30613d8700c401645e1783652a2bcc",
+  "corpus_files": [
+    {
+      "name": "avion_helado_klarens.txt",
+      "sha256": "583bf1cf97017bd4d9c9d4f95d8692e8fbb2e98ffe72ffb48a4ba7dd8d2b6f1d"
+    },
+    {
+      "name": "cultura_vallenato.txt",
+      "sha256": "51e434fcaa96ea673e7760c51a9fc51ae743184a015a539f3f923c788c76ecdb"
+    },
+    {
+      "name": "eventos_y_festivales.txt",
+      "sha256": "bfb9fbbb1e0de57ac93f0ab31cb3657963431100fc0883f6240dafb10ca5898f"
+    },
+    {
+      "name": "geografia_y_clima.txt",
+      "sha256": "8746ec4b866092fcd665396852cf59aa8434aadbbab2d1e7e777321c76a22b9a"
+    },
+    {
+      "name": "klarens_productos_puntosventa.txt",
+      "sha256": "b4e8f6ecd100f68ab057680e9dd65876dffab6a7fd92f040cd3f2544cd679ec0"
+    },
+    {
+      "name": "personajes_ilustres.txt",
+      "sha256": "4ce363ff2a0ec7720fe832830f78669a3c0002d47c5c3bd7321fd1e4d210bf90"
+    },
+    {
+      "name": "turismo_gastronomia.txt",
+      "sha256": "067aad864f34ee796829dbf0f2ab052cedf2bfac1e7b34ae869773f8902e0a0a"
+    },
+    {
+      "name": "valledupar_historia.txt",
+      "sha256": "0b0eb197a5f9483c209f6b9e3c75ce388463b0ebe0df01f6c6f971f18bc9e696"
+    }
+  ],
+  "cases": 31,
+  "variants": [
+    "baseline",
+    "proyectos",
+    "remindrag"
+  ],
+  "results": {
+    "baseline/initial": {
+      "n": 31,
+      "mean_latency_seconds": 22.008,
+      "median_latency_seconds": 20.851,
+      "mean_source_recall_at_4": 0.9615,
+      "mean_evidence_coverage_at_4": 0.8128,
+      "mean_llm_calls": 1,
+      "mean_tokens_estimated": 677.7
+    },
+    "proyectos/initial": {
+      "n": 31,
+      "mean_latency_seconds": 26.193,
+      "median_latency_seconds": 20.562,
+      "mean_source_recall_at_4": 0.9615,
+      "mean_evidence_coverage_at_4": 0.8385,
+      "mean_llm_calls": 1,
+      "mean_tokens_estimated": 825.8
+    },
+    "remindrag/initial": {
+      "n": 31,
+      "mean_latency_seconds": 33.704,
+      "median_latency_seconds": 27.208,
+      "mean_source_recall_at_4": 0.4423,
+      "mean_evidence_coverage_at_4": 0.1378,
+      "mean_llm_calls": 2.1,
+      "mean_tokens_estimated": 1528.1
+    },
+    "baseline/repeat_literal": {
+      "n": 10,
+      "mean_latency_seconds": 21.782,
+      "median_latency_seconds": 18.102,
+      "mean_source_recall_at_4": 1.0,
+      "mean_evidence_coverage_at_4": 0.8667,
+      "mean_llm_calls": 1,
+      "mean_tokens_estimated": 688.1
+    },
+    "proyectos/repeat_literal": {
+      "n": 10,
+      "mean_latency_seconds": 23.87,
+      "median_latency_seconds": 22.055,
+      "mean_source_recall_at_4": 1.0,
+      "mean_evidence_coverage_at_4": 0.9,
+      "mean_llm_calls": 1,
+      "mean_tokens_estimated": 865.3
+    },
+    "remindrag/repeat_literal": {
+      "n": 10,
+      "mean_latency_seconds": 31.606,
+      "median_latency_seconds": 28.351,
+      "mean_source_recall_at_4": 0.45,
+      "mean_evidence_coverage_at_4": 0.1667,
+      "mean_llm_calls": 2,
+      "mean_tokens_estimated": 1525.6
+    },
+    "baseline/repeat_paraphrase": {
+      "n": 10,
+      "mean_latency_seconds": 27.755,
+      "median_latency_seconds": 18.357,
+      "mean_source_recall_at_4": 1.0,
+      "mean_evidence_coverage_at_4": 0.8667,
+      "mean_llm_calls": 1,
+      "mean_tokens_estimated": 704.1
+    },
+    "proyectos/repeat_paraphrase": {
+      "n": 10,
+      "mean_latency_seconds": 43.063,
+      "median_latency_seconds": 32.38,
+      "mean_source_recall_at_4": 1.0,
+      "mean_evidence_coverage_at_4": 0.9,
+      "mean_llm_calls": 1,
+      "mean_tokens_estimated": 914.2
+    },
+    "remindrag/repeat_paraphrase": {
+      "n": 10,
+      "mean_latency_seconds": 46.965,
+      "median_latency_seconds": 41.322,
+      "mean_source_recall_at_4": 0.45,
+      "mean_evidence_coverage_at_4": 0.1667,
+      "mean_llm_calls": 2,
+      "mean_tokens_estimated": 1649.1
+    }
+  },
+  "note": "La calidad requiere completar manual_review.csv; los tokens pueden ser estimados."
+}
